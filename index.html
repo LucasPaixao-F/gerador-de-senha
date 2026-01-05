@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerador de Senha Aleatoria</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="senha-container">
+      <h2>Gerador de Senha Aleatoria</h2>
+      <div class="input-container">
+        <input
+          type="text"
+          id="input"
+          class="input"
+          placeholder="Criar uma senha"
+          readonly
+        />
+        <i class="fa-solid fa-copy fa-2x"></i>
+      </div>
+      <button class="btn">Gerar Senha</button>
+    </div>
+    <div class="alerta-container active">Senha Copiada!</div>
+    <script src="index.js"></script>
+  </body>
+</html>
